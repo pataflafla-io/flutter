@@ -1,12 +1,22 @@
 # Body Mass Index Calculator
 
-Primer aplicación mobile multiplataforma usando Flutter. Esta aplicación calcula el índice de masa corporal dado los parámetros necesarios. Lejos esta de ser funcional, es mi primer aproximación al desarrollo mobile.
-Además, aproveché la oportunidad para crear una arquitectura lo más desacoplada posible (vengo del desarrollo web), donde los valores iniciales se encuentran en un clase separada, donde no hay magic numbers, etc.
+Mi primer aplicación mobile multiplataforma desarrollada con Flutter.
 
-## ¿Qué aprendí?
+Se trata de una pequeña aplicación que permite calcular el Índice de Masa Corporal (IMC) a partir de los parámetros necesarios para su cálculo.
 
-- Mi segundo acercamiento (_el primero fue hace muchos años, en el intento de Google de reemplazar JS_) al lenguaje de programación Dart
-- Componentes en Flutter
-- Stateless/Stateful
-- Navegación entre pantallas
-- Como pasar valores entre pantallas
+Está lejos de ser una aplicación funcional o un producto terminado. Es, ante todo, una primera aproximación al desarrollo mobile con Flutter y una oportunidad para explorar los conceptos fundamentales del framework.
+
+Viniendo del desarrollo web, aproveché este experimento para trasladar algunas de las buenas prácticas con las que suelo trabajar: una arquitectura lo más desacoplada posible, separación de responsabilidades y centralización de valores iniciales para evitar *magic numbers* y facilitar el mantenimiento del código.
+
+## ¿Qué exploré y aprendí?
+
+- **Dart:** un nuevo acercamiento al lenguaje. El primero había sido hace muchos años, cuando Google exploraba la posibilidad de utilizarlo como alternativa a JavaScript.
+- **Flutter:** estructura de aplicaciones y composición de interfaces mediante widgets.
+- **StatelessWidget y StatefulWidget:** diferencias y casos de uso.
+- **Navegación:** transición entre pantallas.
+- **Comunicación entre pantallas:** cómo pasar y recibir valores durante la navegación.
+- **Organización del código:** separación de responsabilidades y desacoplamiento de componentes.
+
+## Estado
+
+Experimento de aprendizaje. No pretende ser una calculadora de IMC completa ni una aplicación lista para producción.
