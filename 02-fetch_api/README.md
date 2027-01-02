@@ -1,17 +1,22 @@
-# Rick and Morty fetch API
+# Rick and Morty – Fetch API
 
-Segunda mini aplicación usando Flutter. En esta oportunidad, me enfoqué en como
-realizar un fetch a una API y entender como funciona la asincronía en Dart.
+Segunda mini aplicación desarrollada con Flutter.
 
-## ¿Qué aprendí?
+En este experimento me enfoqué en explorar la comunicación con servicios externos a través de una API REST, utilizando la [Rick and Morty API](https://rickandmortyapi.com/).
 
-- Profundicé conocimientos en Dart
-- Como realizar un fetch a un endpoint
-- Como modelar la respuesta
-- Future/Async/Await
-- http library
+El objetivo principal fue familiarizarme con el manejo de operaciones asíncronas en Dart, entender cómo realizar solicitudes HTTP, interpretar las respuestas recibidas y modelar los datos para utilizarlos dentro de la aplicación.
 
-### ToDo
+## ¿Qué exploré y aprendí?
 
-- Manejo de errores
-- Mejorar la arquitectura (no magic numbers, etc)
+- Profundización en Dart.
+- Consumo de endpoints mediante solicitudes HTTP.
+- Modelado de datos a partir de respuestas JSON.
+- Programación asíncrona con `Future`, `async` y `await`.
+- Uso de la librería `http` para realizar solicitudes HTTP.
+- Integración de datos provenientes de una API externa con la interfaz de Flutter.
+
+## ToDo
+
+- Incorporar un manejo de errores más completo (errores HTTP, conectividad y respuestas inesperadas).
+- Mejorar la arquitectura y la separación de responsabilidades.
+- Revisar la gestión de valores constantes y eliminar *magic numbers*.
