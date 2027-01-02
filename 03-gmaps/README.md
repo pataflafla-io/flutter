@@ -1,19 +1,30 @@
-# GMAPS
+# Google Maps Integration
 
-Aplicación muy simple en la que expereimenté integrando Google Maps, además, aproveché para explorar algunos widgets de Flutter (_AlertDialog, etc_), así como jugar con las opciones que ofrece el SDK de Google Maps como el añadir markers.
+Tercera mini aplicación desarrollada con Flutter.
 
-## ¿Qué aprendí?
+En este experimento exploré la integración de Google Maps en una aplicación multiplataforma, utilizando el plugin `google_maps_flutter` y algunas de las funcionalidades que ofrece el SDK.
 
-- Profundicé conocimientos en Dart
-- Google Maps Flutter plugin
-- Integración de Google Maps
+Además de incorporar el mapa, aproveché para experimentar con distintos widgets de Flutter, como `AlertDialog`, y explorar algunas de las posibilidades de interacción que ofrece Google Maps, como la incorporación de markers.
 
-### Nota:
+## ¿Qué exploré y aprendí?
 
-Para que funcione correctame es necesario agregar la API KEY correspondiente a Google Maps en las plataformas donde la aplicación vaya a correr.
+- Profundización en Dart y Flutter.
+- Integración de Google Maps mediante el plugin `google_maps_flutter`.
+- Configuración del SDK de Google Maps para Android e iOS.
+- Incorporación y personalización de markers en el mapa.
+- Exploración de widgets de Flutter, como `AlertDialog`.
 
-IOS (_archivo: ios > Runner > AppDelegate.swift_):
-```Swift
+## Configuración
+
+Para que la aplicación funcione correctamente, es necesario configurar una API Key de Google Maps para cada plataforma.
+
+### iOS
+
+Archivo: `ios/Runner/AppDelegate.swift`
+
+Agregar la importación de Google Maps y registrar la API Key:
+
+```swift
 import Flutter
 import UIKit
 import GoogleMaps
@@ -34,17 +45,30 @@ import GoogleMaps
 }
 ```
 
-Android (_archivo: android > app > src > main > AndroidManifest.xml_):
+### Android
+
+Archivo: `android/app/src/main/AndroidManifest.xml`
+
+Agregar la API Key dentro del elemento `application`:
+
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:label="gmaps"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
-        ...
+        
         <meta-data
             android:name="com.google.android.geo.API_KEY"
             android:value="<YOUR_GOOGLE_MAPS_API_KEY>" />
-            ...
+
+        ...
     </application>
+</manifest>
 ```
+
+**Importante:** reemplazar `<YOUR_GOOGLE_MAPS_API_KEY>` por una API Key válida, habilitando previamente los servicios correspondientes en Google Cloud Console.
+
+## Estado
+
+Experimento de aprendizaje. La configuración de Google Maps requiere credenciales propias para cada entorno de ejecución.
