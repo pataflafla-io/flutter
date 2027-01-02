@@ -1,13 +1,20 @@
-# Persistence
+# Preferences & Persistence
 
-Ejemplo de persistencia de preferencias.
+Cuarta mini aplicación desarrollada con Flutter.
 
-## ¿Qué aprendí?
-- Profundicé en Dart
-- Shared preferences: plugin para persistir datos simples para cada plataforma.
-- Flutter launcher icons: herramienta de línea de comandos para crear el ícono de la aplicación.
-- Cambiar de modo (light/dark) en el theme usando valueNotifier.
+En este experimento me enfoqué en explorar mecanismos de persistencia local para almacenar preferencias del usuario y conservar determinadas configuraciones entre sesiones de la aplicación.
 
-### ToDo
-- Implementar multi lenguaje para que se reflejen los cambios al cambiar de idioma
-- Ajustar el tamaño de la fuente 
+Además, aproveché para experimentar con la gestión dinámica del tema visual (light/dark), utilizando `ValueNotifier` para reflejar los cambios en la interfaz, y con herramientas para personalizar la identidad visual de la aplicación.
+
+## ¿Qué exploré y aprendí?
+
+- Profundización en Dart y Flutter.
+- **SharedPreferences:** utilización del plugin para almacenar y recuperar preferencias simples de forma persistente en las distintas plataformas.
+- **Gestión de temas:** alternancia entre los modos light y dark.
+- **ValueNotifier:** gestión reactiva de valores y actualización de la interfaz ante cambios de estado.
+- **Flutter Launcher Icons:** utilización de una herramienta CLI para generar y configurar los íconos de la aplicación.
+
+## ToDo
+
+- Implementar soporte multilenguaje (internacionalización / i18n), permitiendo cambiar el idioma de la aplicación y reflejarlo en la interfaz.
+- Revisar y ajustar la escala y el tamaño de las fuentes para mejorar la experiencia de usuario.
